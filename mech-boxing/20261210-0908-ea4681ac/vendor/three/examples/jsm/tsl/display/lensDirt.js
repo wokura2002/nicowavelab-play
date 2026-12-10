@@ -1,0 +1,1 @@
+import{float as e,Fn as p,vec2 as i,vec4 as d,uv as u,min as r,screenSize as l,convertToTexture as b}from"three/tsl";export const lensDirt=p(([t,o,m=e(1)])=>{t=b(t);const s=t.uvNode||u(),n=i(o.size(0)).toConst(),c=l.x.div(l.y).div(n.x.div(n.y)).toConst(),v=s.sub(.5).mul(i(r(c,1),r(c.reciprocal(),1))).add(.5).toConst(),a=o.sample(v).rgb.mul(t.sample(s).rgb).mul(m);return d(a,1)});
