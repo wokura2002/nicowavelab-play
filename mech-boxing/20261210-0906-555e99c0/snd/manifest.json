@@ -1,0 +1,141 @@
+{
+ "footstep": {
+  "file": "footstep.mp3",
+  "rate": 32000,
+  "samples": 25600
+ },
+ "dash": {
+  "file": "dash.mp3",
+  "rate": 32000,
+  "samples": 34656
+ },
+ "punch-windup": {
+  "file": "punch-windup.mp3",
+  "rate": 24000,
+  "samples": 15912
+ },
+ "punch-release": {
+  "file": "punch-release.mp3",
+  "rate": 24000,
+  "samples": 21432
+ },
+ "ui-click": {
+  "file": "ui-click.mp3",
+  "rate": 24000,
+  "samples": 16392
+ },
+ "fight-start": {
+  "file": "fight-start.mp3",
+  "rate": 32000,
+  "samples": 31776
+ },
+ "hit-guard": {
+  "file": "hit-guard.mp3",
+  "rate": 32000,
+  "samples": 26240
+ },
+ "hit-clean": {
+  "file": "hit-clean.mp3",
+  "rate": 44100,
+  "samples": 35280
+ },
+ "hit-final": {
+  "file": "hit-final.mp3",
+  "rate": 44100,
+  "samples": 60108
+ },
+ "fall": {
+  "file": "fall.mp3",
+  "rate": 44100,
+  "samples": 55125
+ },
+ "gong": {
+  "file": "gong.mp3",
+  "rate": 32000,
+  "samples": 74016
+ },
+ "crowd-cheer": {
+  "file": "crowd-cheer.mp3",
+  "rate": 24000,
+  "samples": 195672
+ },
+ "hyoshigi": {
+  "file": "hyoshigi.mp3",
+  "rate": 32000,
+  "samples": 25600
+ },
+ "boot-open": {
+  "file": "boot-open.mp3",
+  "rate": 44100,
+  "samples": 43659
+ },
+ "intro-msg": {
+  "file": "intro-msg.mp3",
+  "rate": 32000,
+  "samples": 4256
+ },
+ "text-impact": {
+  "file": "text-impact.mp3",
+  "rate": 44100,
+  "samples": 25578
+ },
+ "breath-in": {
+  "file": "breath-in.mp3",
+  "rate": 24000,
+  "samples": 15672
+ },
+ "breath-out": {
+  "file": "breath-out.mp3",
+  "rate": 24000,
+  "samples": 24000
+ },
+ "breath-in2": {
+  "file": "breath-in2.mp3",
+  "rate": 24000,
+  "samples": 19920
+ },
+ "breath-out2": {
+  "file": "breath-out2.mp3",
+  "rate": 24000,
+  "samples": 25200
+ },
+ "praise": {
+  "file": "praise.mp3",
+  "rate": 32000,
+  "samples": 23456
+ },
+ "rate-land": {
+  "file": "rate-land.mp3",
+  "rate": 24000,
+  "samples": 14880
+ },
+ "rank-show": {
+  "file": "rank-show.mp3",
+  "rate": 44100,
+  "samples": 63063
+ },
+ "power-off": {
+  "file": "power-off.mp3",
+  "rate": 24000,
+  "samples": 66000
+ },
+ "engine": {
+  "file": "engine.mp3",
+  "rate": 24000,
+  "samples": 154080,
+  "loop": {
+   "start": 2.42,
+   "end": 6.42
+  }
+ },
+ "vs-spark": {
+  "file": "vs-spark.mp3",
+  "rate": 44100,
+  "samples": 103025
+ },
+ "dogtag": {
+  "file": "dogtag.mp3",
+  "rate": 32000,
+  "samples": 12800
+ }
+}
