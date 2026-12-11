@@ -1,0 +1,1 @@
+import{float as m,Fn as a,vec3 as g,vec4 as x,min as M,max as d,mix as f,luminance as p}from"three/tsl";export const bleach=a(([t,e=1])=>{const n=t,o=p(n.rgb),s=g(o),c=M(1,d(0,m(10).mul(o.sub(.45)))),r=s.mul(n.rgb).mul(2),i=m(2).mul(s.oneMinus()).mul(n.rgb.oneMinus()).oneMinus(),b=f(r,i,c),u=n.a.mul(e),l=u.mul(b.rgb);return l.addAssign(n.rgb.mul(u.oneMinus())),x(l,n.a)});

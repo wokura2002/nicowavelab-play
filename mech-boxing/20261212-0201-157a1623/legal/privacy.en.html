@@ -1,0 +1,182 @@
+<h2 class="legal-h1">MBL -Mecha Boxing League- Privacy Policy</h2>
+<p>NicoWaveLab (&quot;we&quot;, &quot;us&quot;) handles information in the browser game &quot;MBL -Mecha Boxing League-&quot; (the &quot;Game&quot;) as follows. The Japanese version of this policy prevails. If the English and Japanese versions differ, the Japanese version applies.</p>
+<p>Operator: NicoWaveLab (sole proprietorship). The operator&#39;s name and address will be disclosed without delay on request to the contact point in Section 7.</p>
+<h3 class="legal-h2">1. Information we handle</h3>
+<p>The Game does not require registration of a real name, email address, address and so on. The information we handle is as follows.</p>
+<p><strong>Information stored on our servers</strong></p>
+<ul>
+<li>When an account is created (when you first register a name on the title screen, or first start searching for a rated match without choosing a name), we store a player ID (a randomly generated number) and a hash of the login key (the key itself is not stored). The key is sent to the server over an encrypted connection each time you log in or view your record
+</li>
+<li>Your name (a nickname chosen by the player), your paint and emblem selections, and the times the name was created or changed
+</li>
+<li>Rating, wins and losses, win streaks, per-season results and rank
+</li>
+<li>Match records (opponent, result, time, change in rating)
+<ul>
+<li>For matches voided on suspicion of cheating, we keep a detailed record (including records of inputs) for checking
+</li>
+<li>When you win or draw a match against a CPU, we receive and keep a record of your inputs to verify the result
+</li>
+</ul>
+</li>
+<li>Records for fair matchmaking: the IDs of the opponents in your most recent 20 matches and cheating-suspicion flags; the number of times the same two players have played each other in a day
+</li>
+<li>A hash made from the IP address you connect from (a form mixed with a secret value; the original IP address cannot be recovered from it as is). We store it when an account is created. We also use the IP address hash when stopping abusive connections
+</li>
+</ul>
+<p><strong>Information used to mediate connections (IP addresses)</strong></p>
+<ul>
+<li>The server that mediates match connections temporarily holds the IP address itself (for IPv6, the upper 64 bits) and the time of use, to manage connections and to apply short-term rate limits. Items are deleted in order once the limit period (at most 1 hour) has passed
+</li>
+<li>While you are connected, the rated match server uses a value made from your IP address to avoid pairing players on the same network and to calculate ratings
+</li>
+<li>To look for opponents in nearby regions first, we use the approximate region that can be determined from your IP address (a grid of several hundred km), only while you are connected. We do not store it
+</li>
+<li>In addition, to set up matches and to check connection speed, we use the Game&#39;s version, a check value of the computation on your device (a value used to confirm that the devices in a match compute the same results), and the time communication took. Communication times between regions are tallied and stored as an average for each combination of regions (they are not linked to individual players)
+</li>
+</ul>
+<p><strong>Information stored in your browser (localStorage and so on)</strong></p>
+<ul>
+<li>Settings, practice progress, the account ID and key, copies of your name and rating, and your chosen paint and emblem. Of these, settings and practice progress are not sent to us. Paint, emblem and name are sent to the server in rated matches and other matches. The key is sent for login, but the server stores only a hash
+</li>
+<li>If you clear the browser data, these are deleted too. If you lose the key, you cannot return to the same account (there is currently no way to re-create a key). On another site or portal, the browser storage is separate, so the same account and records cannot be used
+</li>
+<li>The Game does not use cookies for advertising or tracking
+</li>
+</ul>
+<p><strong>Information handled during communication</strong></p>
+<ul>
+<li>When you connect to the Game&#39;s pages or servers, your IP address, browser type and so on are recorded by the page delivery (hosting) and server services (Section 4 below)
+</li>
+<li>On the official play page (GitHub Pages), we use Cloudflare Web Analytics to count visits. The page URL, referrer, country, the type of device and browser, and so on are sent to Cloudflare (no cookies are used)
+</li>
+<li>In friend matches, when the relay server cannot be used and the connection target is looked up, your IP address may be passed to Google&#39;s STUN server
+</li>
+<li>To confirm that the results of matches against a CPU opponent are legitimate, our server sends the match number, a mark showing the Game&#39;s version, the CPU&#39;s strength, the random seed, the input record and the reported result to Google Cloud (Cloud Functions; Tokyo region), provided by Google LLC, in batches every 5 minutes. Player IDs, names, IP addresses (and their hashes) and paint are not sent. Cloud Functions replays the match from the record, compares the result and returns a judgment; it does not store the record. The processing status (the number of matches, the counts by judgment, and the numbers of matches whose judgment was not normal) is recorded in Google Cloud logs to investigate failures
+</li>
+<li>When you play inside a portal such as CrazyGames, the end of loading, the start and end of play, the room number used to invite friends, and so on are reported to the portal through the portal&#39;s mechanism (SDK)
+</li>
+</ul>
+<p><strong>Information received through inquiries</strong></p>
+<ul>
+<li>When you use the contact form, we receive the email address and content you enter, to reply and keep a record of our response. We delete them about 2 years after the matter is resolved
+</li>
+</ul>
+<h3 class="legal-h2">2. Purposes of use</h3>
+<ul>
+<li>To run the Game (finding and connecting opponents, recording results and ratings, showing rankings)
+</li>
+<li>To detect and stop cheating and nuisance acts (using IP address hashes, match records and input records)
+</li>
+<li>To fix bugs and improve the Game
+</li>
+<li>To answer inquiries and keep a record of the response (including confirming that you are the person concerned)
+</li>
+</ul>
+<p>When we change the purposes of use, we will tell you the new purposes. Before we start a new use that requires your consent under law, we will obtain it first.</p>
+<h3 class="legal-h2">3. Information shown or passed to other players</h3>
+<ul>
+<li>Your name, rating, win streak, paint and emblem are visible to your opponents in rated matches. Your name, rating, rank, paint and emblem also appear in the rankings (you appear after winning 2 matches in that season). The top of the rankings can be seen by people without an account. Detailed records of results cannot be seen without the owner&#39;s key
+</li>
+<li>In friend matches, your paint and emblem are shown to the other player
+</li>
+<li>Your name, rating and robot&#39;s appearance may appear in other players&#39; streams and videos, and may be made public on the internet. Do not put your real name, school name or contact details in your name
+</li>
+<li><strong>In friend matches (matches by room number), you normally connect directly to the other player&#39;s device, so each player&#39;s IP address may be passed to the other&#39;s device.</strong> If you do not want to pass on your IP address, turn on &quot;Streamer mode&quot; in the settings before you create or join a room. When it is on, your IP address is not passed to the opponent (from the next friend match). Whether the opponent&#39;s IP address is passed to you depends on the opponent&#39;s settings. In the publicly released Game, if streamer mode is on and the relay server cannot be used, the connection is not made and ends. Rated matches always go through the relay server
+</li>
+<li>When streamer mode is on, other players&#39; names on screen are replaced by displays such as &quot;Opponent&quot;. Your own name is not hidden
+</li>
+</ul>
+<h3 class="legal-h2">4. External services</h3>
+<p>The Game uses the following services. Information may be stored and processed in the United States and other countries where these companies have servers. Information is also handled under each service&#39;s own policy.</p>
+<p><strong>Companies to which we entrust the operation of servers (outsourcing)</strong></p>
+<ul>
+<li>Cloudflare, Inc. (match servers, database, communication relay, logs, visit counts): a company in the United States
+</li>
+<li>GitHub, Inc. (GitHub Pages; delivery (hosting) of the Game&#39;s official play page, play.nicowavelab.com): a company in the United States
+</li>
+<li>Google LLC (Firebase Hosting; delivery (hosting) of the pages of games.nicowavelab.com and nicowavelab.com, including the contact form): a company in the United States
+</li>
+<li>Google LLC (Google Cloud Cloud Functions; confirming that the results of CPU matches are legitimate; Tokyo region): a company in the United States
+</li>
+</ul>
+<p><strong>Where information is passed when connecting</strong></p>
+<ul>
+<li>Google LLC (STUN server; looking up connection targets for friend matches): a company in the United States
+</li>
+</ul>
+<p><strong>Portals</strong></p>
+<ul>
+<li>When you play inside a portal (such as CrazyGames), that portal&#39;s privacy policy also applies. The portal may collect information on its own under its own policy, separately from us (advertising is also shown by the portal)
+</li>
+</ul>
+<h3 class="legal-h2">5. Provision to third parties</h3>
+<p>We do not sell the information we collect. Except where permitted or required by law and in similar cases, we do not provide it to third parties without the person&#39;s consent (except when we entrust processing to the outsourced companies in Section 4 above).</p>
+<h3 class="legal-h2">6. Retention periods</h3>
+<p>The following periods are cleaned up in daily housekeeping, deleting items in order once they have passed (this may be several days late).</p>
+<ul>
+<li>Accounts and results: while we provide the Game
+</li>
+<li>The IP address hash from account creation, and the daily match count for the same two players: about 30 days
+</li>
+<li>IP address hashes used for measures that block connections: until the measure expires (for an indefinite measure, until the measure is lifted)
+</li>
+<li>Match records: in principle 90 days. Of these, detailed records for checking cheating suspicion and input records of CPU matches: in principle 30 days
+</li>
+<li>IDs and flags of opponents from the most recent 20 matches: attached to the account and replaced with each new match
+</li>
+<li>Per-season results (rating, wins and losses, rank): as with the account, while we provide the Game
+</li>
+<li>Tallied communication times between regions (the average and count for each combination of regions; not linked to individual players): stored with no set period
+</li>
+<li>IP addresses held by the connection-mediating server: as described in Section 1 above (at most 1 hour)
+</li>
+<li>Input records sent to Cloud Functions: not stored by Cloud Functions; discarded once the judgment is returned. Processing status logs (Google Cloud): 30 days (Google Cloud&#39;s default period)
+</li>
+<li>Logs, copies kept for ranking display, and history for restoration after failures may keep information from before deletion for a certain period (normally up to 1 day for ranking copies, up to 7 days for the last copy shown while the server is temporarily closed, and up to about 30 days for restoration history)
+</li>
+<li>Inquiry contents (including the email address): about 2 years after the matter is resolved
+</li>
+</ul>
+<h3 class="legal-h2">7. Requests for disclosure, correction, deletion and so on, and contact point</h3>
+<p>You may request, regarding your own information held by us, notification of the purposes of use, disclosure, correction, addition, deletion, cessation of use, and cessation of provision to third parties. Please contact the contact point below. After confirming that you are the person concerned, we will respond without delay in accordance with law. We charge no fee. Complaints and consultations about the handling of information are accepted at the same contact point.</p>
+<p><strong>Procedure for deleting an account or records</strong></p>
+<ol>
+<li>Send a message through the contact form (<a class="legal-link" href="https://nicowavelab.com/games/contact/?game=mech-boxing" target="_blank" rel="noopener" data-ext>https://nicowavelab.com/games/contact/?game=mech-boxing</a>) saying that you want deletion, and the player ID shown on the Game&#39;s &quot;Records&quot; screen. Do not write the login key in the form
+</li>
+<li>We confirm that you are the person concerned. For example, we ask whether your name, rating and the period you played match, and whether they match the records remaining in your browser. If we cannot confirm, we may decline, to avoid deleting someone else&#39;s records. Knowing the ID alone is not treated as being the person concerned
+</li>
+<li>Once confirmed, we delete the account and results. It normally takes up to about 1 day to disappear from the ranking display (while the server is temporarily closed, the last copy is shown, so it may take longer). Records for which the periods in Section 6 remain (such as restoration history) will also be deleted within those periods
+</li>
+</ol>
+<p>Contact point: contact form (<a class="legal-link" href="https://nicowavelab.com/games/contact/?game=mech-boxing" target="_blank" rel="noopener" data-ext>https://nicowavelab.com/games/contact/?game=mech-boxing</a>)</p>
+<h3 class="legal-h2">8. Security measures</h3>
+<ul>
+<li>Only the operator handles the information
+</li>
+<li>The accounts for the services we use to run the Game (servers, database, website and mail) are protected with passkeys or two-factor authentication and can be used only by the operator. The secret keys we use are kept in a mechanism for holding secret values, separate from the program
+</li>
+<li>IP addresses are stored as hashes mixed with a secret value, except those held temporarily by the connection-mediating server (Section 1). They are deleted after set periods
+</li>
+<li>When using services in foreign countries, we check and manage them in light of that country&#39;s systems
+</li>
+</ul>
+<h3 class="legal-h2">9. Children&#39;s information</h3>
+<p>The Game does not ask you to enter information that identifies an individual, such as a real name or email address. Do not put personal information such as your real name, school name or contact details in your name (nickname). Your name may appear in the rankings and in streams.</p>
+<p>If you are under 13 (under 16 in the EEA, depending on the country), please play with the consent and involvement of a parent or guardian. If a parent or guardian asks, we will delete the child&#39;s account. For use by people under 18, see also the Terms of Use.</p>
+<h3 class="legal-h2">10. For people in the EEA (European Economic Area) and the United Kingdom</h3>
+<ul>
+<li>The party that decides how information is handled (the controller) is us (NicoWaveLab). The contact point is the one in Section 7
+</li>
+<li>The reasons for handling (legal bases) are providing the Game (performance of a contract) and preventing cheating and keeping the Game safe (our legitimate interests)
+</li>
+<li>You have the right to request access to, correction of, deletion of, restriction of use of, and portability of your information, and the right to object to its use. Please contact the contact point in Section 7
+</li>
+<li>If you are not satisfied with our response, you can lodge a complaint with the supervisory authority of the country where you live
+</li>
+<li>Information may be transferred to the United States and elsewhere, as described in Section 4. Transfers rely on mechanisms such as standard contractual clauses provided by each service
+</li>
+</ul>
+<h3 class="legal-h2">11. Changes to this policy</h3>
+<p>We may change this policy. When we do, we will give advance notice of the fact of the change, the content after the change and the date it takes effect, on the Game&#39;s screen or on this page. For a change that requires your consent under law, we will obtain your consent.</p>
+<p>Date of enactment: December 10, 2026　／　Operator: NicoWaveLab</p>
